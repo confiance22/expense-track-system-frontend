@@ -12,10 +12,15 @@ body {
   padding: 16px;
 }
 
-.navlink:hover {
-  background-color: #ffffff;
-  color: #000000;
+.navlink {
+  color: #ffffff;
   padding: 4px 6px;
   border-radius: 4px;
   text-decoration: none;
+}
+
+.navlink:hover,
+.navlink.active {
+  background-color: #ffffff;
+  color: #000000;
 }
