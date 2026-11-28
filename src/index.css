@@ -19,7 +19,12 @@ body {
   text-decoration: none;
 }
 
-.navlink:hover,
+.navlink:hover {
+  background-color: #d9d9d9;
+  color: #000000;
+  border-radius: 0px;
+}
+
 .navlink.active {
   background-color: #ffffff;
   color: #000000;
