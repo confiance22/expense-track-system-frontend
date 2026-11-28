@@ -5,18 +5,6 @@ function Navbar() {
     const location = useLocation();
     const [hover, setHover] = useState('');
 
-    const linkStyle = (path) => ({
-        display: 'block',
-        marginBottom: '10px',
-        color: '#ffffff',
-        padding: '6px 8px',
-        borderRadius: '4px',
-        backgroundColor: location.pathname === path ? '#ffffff' : (hover === path ? '#333333' : 'transparent'),
-        color: location.pathname === path ? '#000000' : '#ffffff',
-        textDecoration: 'none',
-        transition: 'background-color 0.2s, color 0.2s',
-    });
-
     const items = [
         ['/expense-type', 'Add Expense Type'],
         ['/expense-types', 'View Expense Types'],
@@ -34,7 +22,12 @@ function Navbar() {
         <div style={{ position: 'fixed', top: 0, left: 0, width: '200px', height: '100vh', backgroundColor: '#101214', padding: '20px', boxSizing: 'border-box', color: '#ffffff' }}>
             <h3 className="font-bold">Sidebar</h3><br />
             {items.map(([path, label]) => (
-                <Link key={path} to={path} style={linkStyle(path)} onMouseEnter={() => setHover(path)} onMouseLeave={() => setHover('')}>{label}</Link>
+                <Link key={path} to={path}
+                    onMouseEnter={() => setHover(path)}
+                    onMouseLeave={() => setHover('')}
+                    style={{ display: 'block', marginBottom: '10px', color: '#ffffff', padding: '4px 6px', backgroundColor: (location.pathname === path || hover === path) ? '#ffffff' : 'transparent', color: (location.pathname === path || hover === path) ? '#000000' : '#ffffff' }}>
+                    {label}
+                </Link>
             ))}
         </div>
     );
