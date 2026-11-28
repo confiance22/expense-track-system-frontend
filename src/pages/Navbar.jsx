@@ -31,7 +31,7 @@ function Navbar() {
     ];
 
     return (
-        <div style={{ position: 'fixed', top: 0, left: 0, width: '180px', height: '100vh', backgroundColor: '#101214', padding: '20px', boxSizing: 'border-box', color: '#ffffff' }}>
+        <div style={{ position: 'fixed', top: 0, left: 0, width: '200px', height: '100vh', backgroundColor: '#101214', padding: '20px', boxSizing: 'border-box', color: '#ffffff' }}>
             <h3 className="font-bold">Sidebar</h3><br />
             {items.map(([path, label]) => (
                 <Link key={path} to={path} style={linkStyle(path)} onMouseEnter={() => setHover(path)} onMouseLeave={() => setHover('')}>{label}</Link>
