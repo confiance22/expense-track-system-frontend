@@ -6,7 +6,7 @@ function Navbar() {
     const isActive = (path) => location.pathname === path ? ' active' : '';
 
     return (
-        <div style={{ position: 'fixed', top: 0, left: 0, width: '180px', height: '100vh', backgroundColor: '#101214', padding: '20px', boxSizing: 'border-box', color: '#ffffff' }}>
+        <div style={{ position: 'fixed', top: 0, left: 0, width: '220px', height: '100vh', backgroundColor: '#101214', padding: '20px', boxSizing: 'border-box', color: '#ffffff' }}>
             <h3 className="font-bold">Sidebar</h3><br />
             <Link to="/expense-type" className={'navlink' + isActive('/expense-type')} style={{ display: 'block', marginBottom: '10px' }}>Add Expense Type</Link>
             <Link to="/expense-types" className={'navlink' + isActive('/expense-types')} style={{ display: 'block', marginBottom: '10px' }}>View Expense Types</Link>
