@@ -11,3 +11,11 @@ body {
   border-radius: 8px;
   padding: 16px;
 }
+
+.navlink:hover {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 4px 6px;
+  border-radius: 4px;
+  text-decoration: none;
+}
